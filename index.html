@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#24324A">
+  <title>魔法食譜失竊事件｜分數與等值分數</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#2F3E2D;--paper:#FBE9C8;--cream:#FFF8E9;--gold:#F4A259;--berry:#9E4D58;--green:#5F8D4E;--line:rgba(67,52,37,.18);--shadow:0 20px 60px rgba(16,22,36,.25)}
+    *{box-sizing:border-box}html{min-height:100%;background:#182338}body{margin:0;min-height:100vh;color:var(--ink);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;background:#182338}button,input{font:inherit}button{touch-action:manipulation}button:focus-visible,input:focus-visible{outline:3px solid #62b9b3;outline-offset:3px}.hidden{display:none!important}
+    .app{min-height:100vh;position:relative;isolation:isolate;padding:14px clamp(12px,3vw,40px) 26px;background:linear-gradient(90deg,rgba(16,24,39,.58),rgba(16,24,39,.12) 48%,rgba(16,24,39,.58)),linear-gradient(0deg,rgba(16,24,39,.62),transparent 55%),url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDcwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMyOTM3MmYiLz48c3RvcCBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iIzcwNGIzMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzI0MWMxYiIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJiIj48c3RvcCBzdG9wLWNvbG9yPSIjZjRhMjU5IiBzdG9wLW9wYWNpdHk9Ii44Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjRhMjU5IiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI3MDAiIGZpbGw9InVybCgjYSkiLz48ZWxsaXBzZSBjeD0iNjAwIiBjeT0iMzAwIiByeD0iNTcwIiByeT0iMzQwIiBmaWxsPSJ1cmwoI2IpIi8+PHBhdGggZD0iTTAgNDcwaDEyMDB2MjMwSDB6IiBmaWxsPSIjMzgyYjI0Ii8+PHBhdGggZD0iTTgwIDExMGgxMDQwdjI4SDgwek0xMjAgMzMwaDk2MHYyNEgxMjB6IiBmaWxsPSIjYjE4YTU1Ii8+PGcgZmlsbD0iI2ZiZTljOCI+PHJlY3QgeD0iMTgwIiB5PSIxNDUiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTYwIiByeD0iOCIvPjxyZWN0IHg9IjU0MCIgeT0iMTQ1IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjE2MCIgcng9IjgiLz48cmVjdCB4PSI5MDAiIHk9IjE0NSIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNjAiIHJ4PSI4Ii8+PC9nPjxnIGZpbGw9IiM1ZjhkNGUiPjxjaXJjbGUgY3g9IjI0MCIgY3k9IjE5MCIgcj0iMjYiLz48Y2lyY2xlIGN4PSI2MDAiIGN5PSIyMDAiIHI9IjI4Ii8+PGNpcmNsZSBjeD0iOTYwIiBjeT0iMTkwIiByPSIyNSIvPjwvZz48ZyBmaWxsPSIjZjRhMjU5Ij48Y2lyY2xlIGN4PSIyNDAiIGN5PSIyNTAiIHI9IjIyIi8+PGNpcmNsZSBjeD0iNjAwIiBjeT0iMjU1IiByPSIyMyIvPjxjaXJjbGUgY3g9Ijk2MCIgY3k9IjI1MCIgcj0iMjIiLz48L2c+PC9zdmc+') center/cover fixed;overflow:hidden}
+    .app:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 51% 45%,rgba(255,249,236,.2),transparent 56%);pointer-events:none}
+    .topbar{max-width:1450px;margin:0 auto 16px;min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px;color:#fff9ec}.brand{display:flex;align-items:center;gap:11px;text-shadow:0 2px 8px #111}.crest{width:42px;height:42px;border:1px solid #e5bd70;border-radius:13px;display:grid;place-items:center;color:#f5cb79;background:rgba(36,50,74,.84);font-size:22px}.brand strong{display:block;font-size:16px;letter-spacing:.08em}.brand small{display:block;color:#f3dfb9;font-size:11px;letter-spacing:.06em}.hud{display:flex;align-items:center;gap:9px}.hud-pill{border:1px solid rgba(255,249,236,.35);border-radius:999px;background:rgba(25,37,58,.84);padding:9px 13px;display:flex;align-items:center;gap:7px;font-weight:800;font-variant-numeric:tabular-nums;box-shadow:0 5px 16px rgba(0,0,0,.16)}.hud-pill.timer{color:#ffe1a3}.hud-pill.timer.urgent{color:#ffd2ce;border-color:#d9877c;animation:pulse 1s infinite alternate}.icon-btn{width:42px;height:42px;border-radius:13px;border:1px solid rgba(255,249,236,.35);background:rgba(25,37,58,.84);color:white;cursor:pointer;font-size:18px}.icon-btn:hover{background:#344763}
+    .screen{max-width:1450px;margin:0 auto}.start-layout{min-height:min(760px,calc(100vh - 112px));display:grid;grid-template-columns:minmax(270px,.85fr) minmax(420px,1.15fr);align-items:center;gap:clamp(18px,4vw,64px)}.start-art{min-height:540px;position:relative;display:flex;align-items:end;justify-content:center}.start-art:before{content:"";position:absolute;inset:8% 0 7%;background:radial-gradient(ellipse,rgba(244,232,206,.55),rgba(216,155,61,.1) 48%,transparent 72%);filter:blur(12px)}.walk-sprite{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(25vw,330px);height:min(50vw,600px);background-image:url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMzYwIj48ZWxsaXBzZSBjeD0iMTIwIiBjeT0iMzQyIiByeD0iNzAiIHJ5PSIxMyIgZmlsbD0iIzExMSIgb3BhY2l0eT0iLjI1Ii8+PHBhdGggZD0iTTU3IDMyOGwxMi0xMzBxNS0zNyA1MS00MCA0NiAzIDUxIDQwbDEyIDEzMGgtNDlsLTEzLTkxLTE0IDkxeiIgZmlsbD0iIzVmOGQ0ZSIgc3Ryb2tlPSIjMzYyNjFiIiBzdHJva2Utd2lkdGg9IjgiLz48Y2lyY2xlIGN4PSIxMjAiIGN5PSI5NiIgcj0iNDkiIGZpbGw9IiNlZGJkOTEiLz48cGF0aCBkPSJNNjkgOTVxNi03MiA1Mi03MCA1MCAyIDUyIDY5bC0yMi0yNy01NyA0eiIgZmlsbD0iIzUzMzYyNCIvPjxwYXRoIGQ9Ik03NyA1N3E0My01NCA4OC01bC00LTMwSDc5eiIgZmlsbD0iI2Y0YTI1OSIvPjxjaXJjbGUgY3g9IjEwMyIgY3k9Ijk4IiByPSI0Ii8+PGNpcmNsZSBjeD0iMTM3IiBjeT0iOTgiIHI9IjQiLz48cGF0aCBkPSJNMTA3IDExOXExMyAxMiAyNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YjQ5MzciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTY5IDIxOGwtMzUgNThtMTM3LTU4IDM1IDU4IiBzdHJva2U9IiNlZGJkOTEiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==');background-size:600% 200%;background-position:0 0;filter:drop-shadow(0 24px 20px rgba(12,16,25,.24));animation:walkCycle 1.2s steps(5) infinite,heroFloat 2.8s ease-in-out infinite alternate}.hero-caption{position:absolute;bottom:2%;z-index:2;border:1px solid rgba(244,232,206,.72);border-radius:999px;background:rgba(36,50,74,.88);padding:7px 14px;color:#fff9ec;font-size:12px;letter-spacing:.1em}.story-card,.game-panel,.result-card{border:1px solid rgba(255,249,236,.85);background:linear-gradient(145deg,rgba(255,249,236,.98),rgba(244,232,206,.98));border-radius:26px;box-shadow:var(--shadow);position:relative;overflow:hidden}.story-card:before,.game-panel:before,.result-card:before{content:"";position:absolute;inset:8px;border:1px solid rgba(125,91,52,.2);border-radius:19px;pointer-events:none}.story-card{padding:clamp(26px,4vw,54px);max-width:680px}.eyebrow{color:#855b2a;font-weight:800;font-size:12px;letter-spacing:.17em;text-transform:uppercase}.story-card h1{font-size:clamp(32px,5vw,62px);line-height:1.12;margin:12px 0 16px;color:var(--ink);letter-spacing:.03em}.story-card h1 span{color:#9b542e}.story-card p{font-size:clamp(15px,1.35vw,18px);line-height:1.9;color:#4d4a43;margin:0 0 15px}.story-meta{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}.tag{background:#ebe0cb;border:1px solid #d8c6a6;border-radius:999px;padding:7px 11px;font-size:12px;font-weight:700;color:#5b513f}.start-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:18px}.name-input{height:48px;min-width:180px;flex:1;border:1px solid #c9b99c;border-radius:13px;padding:0 14px;background:#fffdf7;color:var(--ink)}.primary,.secondary,.soft-button{min-height:48px;border-radius:13px;padding:11px 19px;font-weight:800;cursor:pointer;transition:transform .16s,filter .16s}.primary{border:1px solid #9a6c28;color:#fff9ec;background:linear-gradient(180deg,#b98234,#8d5e25);box-shadow:0 7px 0 #66451f,0 12px 20px rgba(80,51,20,.18)}.primary:hover,.secondary:hover,.soft-button:hover{filter:brightness(1.06);transform:translateY(-1px)}.primary:active{transform:translateY(3px);box-shadow:0 3px 0 #66451f}.secondary{border:1px solid #9a8c73;background:#fff9ec;color:#443b2f}.soft-button{border:1px solid #d4c4a6;background:#f2ead9;color:#514938}.tiny-note{font-size:12px!important;color:#746c5e!important;margin-top:13px!important}
+    .game-layout{display:grid;grid-template-columns:minmax(250px,.78fr) minmax(460px,1.22fr);gap:22px;align-items:stretch;min-height:min(760px,calc(100vh - 110px))}.scene-card{position:relative;min-height:560px;border:1px solid rgba(255,249,236,.64);border-radius:25px;overflow:hidden;box-shadow:var(--shadow);background:linear-gradient(180deg,rgba(25,37,58,.05),rgba(20,29,44,.48)),url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDcwMCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJhIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIHN0b3AtY29sb3I9IiMyOTM3MmYiLz48c3RvcCBvZmZzZXQ9Ii41NSIgc3RvcC1jb2xvcj0iIzcwNGIzMiIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzI0MWMxYiIvPjwvbGluZWFyR3JhZGllbnQ+PHJhZGlhbEdyYWRpZW50IGlkPSJiIj48c3RvcCBzdG9wLWNvbG9yPSIjZjRhMjU5IiBzdG9wLW9wYWNpdHk9Ii44Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjRhMjU5IiBzdG9wLW9wYWNpdHk9IjAiLz48L3JhZGlhbEdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iMTIwMCIgaGVpZ2h0PSI3MDAiIGZpbGw9InVybCgjYSkiLz48ZWxsaXBzZSBjeD0iNjAwIiBjeT0iMzAwIiByeD0iNTcwIiByeT0iMzQwIiBmaWxsPSJ1cmwoI2IpIi8+PHBhdGggZD0iTTAgNDcwaDEyMDB2MjMwSDB6IiBmaWxsPSIjMzgyYjI0Ii8+PHBhdGggZD0iTTgwIDExMGgxMDQwdjI4SDgwek0xMjAgMzMwaDk2MHYyNEgxMjB6IiBmaWxsPSIjYjE4YTU1Ii8+PGcgZmlsbD0iI2ZiZTljOCI+PHJlY3QgeD0iMTgwIiB5PSIxNDUiIHdpZHRoPSIxMjAiIGhlaWdodD0iMTYwIiByeD0iOCIvPjxyZWN0IHg9IjU0MCIgeT0iMTQ1IiB3aWR0aD0iMTIwIiBoZWlnaHQ9IjE2MCIgcng9IjgiLz48cmVjdCB4PSI5MDAiIHk9IjE0NSIgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxNjAiIHJ4PSI4Ii8+PC9nPjxnIGZpbGw9IiM1ZjhkNGUiPjxjaXJjbGUgY3g9IjI0MCIgY3k9IjE5MCIgcj0iMjYiLz48Y2lyY2xlIGN4PSI2MDAiIGN5PSIyMDAiIHI9IjI4Ii8+PGNpcmNsZSBjeD0iOTYwIiBjeT0iMTkwIiByPSIyNSIvPjwvZz48ZyBmaWxsPSIjZjRhMjU5Ij48Y2lyY2xlIGN4PSIyNDAiIGN5PSIyNTAiIHI9IjIyIi8+PGNpcmNsZSBjeD0iNjAwIiBjeT0iMjU1IiByPSIyMyIvPjxjaXJjbGUgY3g9Ijk2MCIgY3k9IjI1MCIgcj0iMjIiLz48L2c+PC9zdmc+') 28% center/cover}.scene-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(21,33,51,.04) 15%,rgba(21,33,51,.58) 100%)}.scene-top{position:absolute;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;gap:8px}.scene-chip{border:1px solid rgba(255,249,236,.5);border-radius:999px;background:rgba(36,50,74,.78);padding:8px 11px;color:#fff9ec;font-size:11px;font-weight:700;backdrop-filter:blur(7px)}.character-wrap{position:absolute;bottom:68px;left:50%;transform:translateX(-50%);width:min(76%,360px);height:58%;display:grid;place-items:end center}.character-wrap img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 14px 16px rgba(20,22,28,.24))}.scene-dialogue{position:absolute;bottom:17px;left:16px;right:16px;border:1px solid rgba(255,249,236,.72);border-radius:15px;padding:12px 14px;color:#fff9ec;background:rgba(36,50,74,.91);line-height:1.55;font-size:13px;box-shadow:0 7px 22px rgba(0,0,0,.18)}.scene-dialogue strong{color:#f1c878}.game-panel{padding:clamp(22px,3vw,38px);min-height:560px;display:flex;flex-direction:column}.panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:19px}.panel-head h2{margin:5px 0 0;font-size:clamp(22px,2.6vw,32px);line-height:1.25}.step-label{color:#8c6030;font-size:12px;font-weight:800;letter-spacing:.08em}.progress-count{flex:none;border-radius:999px;background:#e9dec9;color:#5c4c35;padding:8px 12px;font-size:12px;font-weight:800}.progress-track{height:7px;border-radius:99px;background:#e2d5bc;overflow:hidden;margin:-7px 0 20px}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,#9e6c2c,#e3b653);transition:width .3s}.prompt{font-size:clamp(17px,1.65vw,21px);font-weight:700;line-height:1.7;margin:0 0 9px}.subprompt{color:#625b4d;font-size:14px;line-height:1.7;margin:0 0 17px}.math-line{display:inline-block;padding:4px 11px;margin:3px 2px;border:1px solid #d6c39e;border-radius:9px;background:#fffdf8;color:#25344b;font-weight:800;font-size:1.13em;white-space:nowrap}.choice-list{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:6px 0 16px}.choice{min-height:62px;text-align:left;border:1px solid #cfc1a8;border-radius:14px;background:rgba(255,253,248,.8);color:var(--ink);padding:12px 15px;cursor:pointer;font-weight:700;line-height:1.45;transition:.16s}.choice:hover{border-color:#9e6d31;background:#fffdf7;transform:translateY(-1px)}.choice .choice-letter{display:inline-grid;place-items:center;width:25px;height:25px;margin-right:9px;border-radius:8px;background:#e9dfcb;color:#624b29;font-size:12px}.choice.correct{background:#e2efdf;border-color:#6c946d}.choice.wrong{background:#f7e2db;border-color:#c37467}.feedback{border-radius:14px;padding:13px 15px;margin:4px 0 14px;line-height:1.65;font-size:14px;border:1px solid}.feedback.good{background:#e8f0e4;border-color:#a9c4a5;color:#304d37}.feedback.bad{background:#f7e8df;border-color:#dbb39e;color:#684534}.feedback strong{display:block;margin-bottom:3px}.feedback-actions{display:flex;gap:9px;margin-top:10px;flex-wrap:wrap}.panel-actions{margin-top:auto;padding-top:16px;display:flex;align-items:center;justify-content:space-between;gap:10px}.hint-button{border:0;background:transparent;color:#765829;font-weight:800;padding:10px 3px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}.hint-button:disabled{opacity:.4;cursor:not-allowed}.hint-text{padding:10px 12px;border-left:3px solid var(--gold);background:#f4ecd9;color:#564c3b;border-radius:0 9px 9px 0;font-size:13px;line-height:1.6;margin:4px 0 10px}.start-now-float{position:fixed;z-index:15;right:20px;bottom:20px;min-height:58px;padding:13px 22px;border:2px solid #f4d38e;border-radius:16px;background:linear-gradient(180deg,#b98234,#8d5e25);color:#fff9ec;font-size:18px;font-weight:900;box-shadow:0 7px 0 #66451f,0 14px 35px #10182788;cursor:pointer}.start-now-float:hover{filter:brightness(1.08);transform:translateY(-2px)}.helper-prompts{display:flex;gap:6px;flex-wrap:wrap}.helper-prompts button{border:1px solid #aec3aa;border-radius:999px;background:#eff5eb;color:#314c37;padding:6px 10px;font-size:12px;cursor:pointer}.helper-panel{position:fixed;z-index:20;right:16px;bottom:16px;width:min(390px,calc(100vw - 28px));max-height:78dvh;display:flex;flex-direction:column;background:#fff9ec;border:2px solid #bd8e43;border-radius:18px;box-shadow:0 18px 55px #10182788;padding:16px}.helper-head{display:flex;justify-content:space-between;align-items:center}.helper-head h3{margin:0;color:#24324a}.helper-log{overflow:auto;min-height:100px;max-height:250px;padding:10px;background:#f4e8ce;border-radius:12px;margin:10px 0}.helper-msg{padding:8px 10px;border-radius:10px;margin:6px 0;line-height:1.55;font-size:14px}.helper-msg.ai{background:white;margin-right:18px}.helper-msg.user{background:#24324a;color:#fff9ec;margin-left:18px}.helper-form{display:flex;gap:8px}.helper-form input{min-width:0;flex:1;border:1px solid #bca984;border-radius:10px;padding:10px}.type-input{display:flex;gap:9px;margin:8px 0 14px}.type-input input{min-height:52px;min-width:0;flex:1;border:1px solid #cfc1a8;border-radius:12px;padding:10px 14px;background:#fffdf7;font-size:18px}.event-shade{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:16px;background:#121a2bd9}.event-card{width:min(500px,100%);background:#fff9ec;border:3px solid #d89b3d;border-radius:22px;padding:24px;box-shadow:0 22px 60px #0008}.event-card h2{color:#24324a}.event-choices{display:grid;gap:9px}.event-choices button{min-height:48px;border:1px solid #c9b99c;border-radius:12px;background:#fff;color:#24324a;padding:10px;text-align:left;font-weight:700}.transition-view{text-align:center;margin:auto;max-width:560px;padding:20px}.transition-icon{font-size:50px;filter:drop-shadow(0 4px 3px rgba(100,73,36,.15))}.transition-view h2{font-size:30px;margin:10px 0}.transition-view p{line-height:1.8;color:#625b4d}
+    .sort-board{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:11px 0 13px}.dropzone{min-height:150px;border:2px dashed #c9b895;border-radius:15px;background:rgba(255,253,248,.55);padding:10px;transition:.15s}.dropzone.drag-over{border-color:#9c6a2c;background:#f6ecd4}.dropzone h3{font-size:13px;margin:0 0 9px;color:#665334}.dropzone .bucket-items{display:flex;flex-wrap:wrap;gap:6px;min-height:34px}.bucket-chip{border-radius:9px;background:#e9dec9;padding:7px 9px;font-weight:800;font-size:14px}.sort-tray{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.sort-card{min-width:75px;min-height:47px;border:1px solid #a89371;border-radius:12px;background:#fffdf7;color:#29374d;font-size:17px;font-weight:800;cursor:grab;touch-action:none;box-shadow:0 3px 0 #dfd1b7}.sort-card:active{cursor:grabbing}.sort-card.selected{outline:3px solid #d89b3d;background:#fff4d6}.sort-card:disabled{display:none}.sort-instruction{font-size:12px;color:#766b58;margin:0 0 6px}.sort-live{min-height:21px;font-size:13px;color:#53684d;font-weight:700}.toast{position:fixed;z-index:10;left:50%;bottom:20px;transform:translate(-50%,15px);opacity:0;pointer-events:none;background:#24324A;color:#fff9ec;border:1px solid #d3ae6c;border-radius:12px;padding:11px 16px;box-shadow:var(--shadow);transition:.2s}.toast.show{transform:translate(-50%,0);opacity:1}.result-wrap{max-width:1050px;margin:24px auto}.result-card{padding:clamp(24px,4vw,45px)}.result-title{font-size:clamp(29px,4vw,44px);margin:8px 0;color:var(--ink)}.result-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.result-stat{background:#fffdf7;border:1px solid #ddcfb4;border-radius:15px;padding:15px}.result-stat small{display:block;color:#746853}.result-stat strong{display:block;font-size:24px;margin-top:4px}.compare{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:17px 0;padding:14px 16px;background:#eee4d0;border-radius:14px}.stars{font-size:24px;color:#bc812d;letter-spacing:4px}.review-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:14px;margin-top:18px}.review-box{background:rgba(255,253,247,.74);border:1px solid #ddcfb4;border-radius:15px;padding:15px}.review-box h3{margin:0 0 9px;font-size:16px}.mistake-list{padding:0;margin:0;list-style:none;max-height:240px;overflow:auto}.mistake-list li{padding:9px 0;border-top:1px solid #e6dac4;font-size:13px;line-height:1.55}.mistake-list b{color:#8c4c3d}.rank-list{padding:0;margin:0;list-style:none}.rank-list li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid #e6dac4;font-size:13px}.rank-list li:first-child{border-top:0}.result-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:21px}.empty-note{font-size:13px;color:#746c5e}.footer-note{color:rgba(255,249,236,.82);font-size:11px;text-align:center;margin:18px auto 0;text-shadow:0 1px 5px #111;max-width:900px}
+    @keyframes walkCycle{from{background-position:0 0}to{background-position:100% 0}}@keyframes heroFloat{from{translate:0 0}to{translate:0 -6px}}@keyframes pulse{to{box-shadow:0 0 0 5px rgba(217,135,124,.2)}}
+    .scene-card.exploring .character-wrap{left:var(--player-x,12%);top:var(--player-y,68%);bottom:auto;transform:translate(-50%,-50%);width:86px;height:150px;z-index:6;transition:left .2s ease,top .2s ease;pointer-events:none}.scene-card.exploring .character-wrap img{max-height:100%;width:100%;object-fit:contain}.scene-objects{position:absolute;inset:42px 12px 78px;z-index:7;pointer-events:none}.scene-object{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;border:1px solid #ffe2a1;border-radius:14px;padding:9px 12px;background:#263822e8;color:#fff6df;font-weight:800;box-shadow:0 0 22px #f4a25955;cursor:pointer}.scene-object[disabled]{opacity:.55;filter:grayscale(.75);cursor:not-allowed}.scene-object.ready{animation:glow 1.2s infinite alternate}.explore-touch{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}.dpad{display:grid;grid-template-columns:repeat(3,42px);grid-template-rows:repeat(2,40px);gap:3px}.dpad button{border:1px solid #bba780;border-radius:10px;background:#fff8e9;color:#31402e;font-size:18px;font-weight:900;touch-action:none}.dpad button[data-move=up]{grid-column:2}.dpad button[data-move=left]{grid-column:1;grid-row:2}.dpad button[data-move=down]{grid-column:2;grid-row:2}.dpad button[data-move=right]{grid-column:3;grid-row:2}.mission-strip{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.mission-chip{padding:5px 8px;border-radius:999px;background:#ece2cf;color:#554932;font-size:11px;font-weight:700}.mission-chip.done{background:#dfeddb;color:#31533a}.explore-note{font-size:13px;color:#544b3a;line-height:1.6}.story-card,.game-panel,.result-card{--ink:#2F3E2D}
+    @keyframes glow{to{box-shadow:0 0 24px #ffe08c,0 0 10px #f4a259;transform:translate(-50%,-50%) scale(1.04)}}
+    .scene-card .character-wrap.celebrate{animation:heroCelebrate .8s ease-in-out}.scene-card .character-wrap.celebrate img{filter:drop-shadow(0 0 20px #ffdf7b)}.scene-card .character-wrap.worry img{filter:drop-shadow(0 0 12px #f4a259) saturate(.82);transform:rotate(-5deg)}@keyframes heroCelebrate{50%{transform:translate(-50%,-57%) scale(1.12)}}@media(max-width:900px){.start-layout{grid-template-columns:minmax(190px,.65fr) minmax(400px,1.35fr);gap:16px}.start-art{min-height:450px}.walk-sprite{width:min(30vw,270px);height:min(62vw,510px)}.game-layout{grid-template-columns:minmax(200px,.68fr) minmax(400px,1.32fr);gap:14px}.scene-card,.game-panel{min-height:590px}.game-panel{padding:23px}}
+    @media(max-width:680px){.app{padding:10px 11px 20px;background-attachment:scroll;background-position:center}.topbar{margin-bottom:10px;min-height:52px}.crest{width:36px;height:36px}.brand strong{font-size:13px}.brand small{font-size:9px}.hud{gap:5px}.hud-pill{padding:8px 9px;font-size:12px}.icon-btn{width:38px;height:38px}.start-layout{display:flex;flex-direction:column;gap:10px;min-height:auto}.start-art{min-height:220px;width:100%;order:0}.walk-sprite{height:260px;width:130px}.hero-caption{bottom:0}.story-card{order:1;padding:27px 22px 23px;width:100%;border-radius:21px}.story-card:before,.game-panel:before,.result-card:before{inset:6px}.story-card h1{font-size:35px}.story-card p{font-size:14px}.story-meta{margin:13px 0}.start-controls{align-items:stretch}.name-input{min-width:100%;flex:auto}.primary,.secondary{width:100%}.game-layout{display:flex;flex-direction:column;min-height:auto}.scene-card{min-height:195px;max-height:230px;order:0}.scene-top{top:9px;left:10px;right:10px}.scene-chip{font-size:10px;padding:6px 8px}.character-wrap{height:82%;width:145px;left:auto;right:12px;bottom:7px;transform:none;opacity:.86}.scene-dialogue{left:10px;right:95px;bottom:10px;padding:9px 10px;font-size:11px}.game-panel{min-height:calc(100dvh - 285px);padding:20px 17px;border-radius:20px;order:1}.panel-head{margin-bottom:15px;padding-bottom:13px}.panel-head h2{font-size:23px}.prompt{font-size:17px}.subprompt{font-size:13px}.choice-list{grid-template-columns:1fr;gap:8px}.choice{min-height:54px}.sort-board{gap:8px}.dropzone{min-height:125px;padding:8px}.result-wrap{margin:8px auto}.result-card{padding:23px 17px}.result-summary{grid-template-columns:1fr 1fr}.result-summary .result-stat:last-child{grid-column:1/-1}.review-grid{grid-template-columns:1fr}.panel-actions{align-items:flex-end}.panel-actions .primary{width:auto}.result-actions .primary,.result-actions .secondary{width:100%}.footer-note{font-size:10px}}
+    @media(max-width:380px){.brand small{display:none}.hud-pill{padding:7px;font-size:11px}.sort-board{grid-template-columns:1fr}.dropzone{min-height:88px}.result-summary{grid-template-columns:1fr 1fr}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+<!-- 老師修改題目：編輯下方 QUESTION_BANK 陣列。每題包含 id、stage、prompt、choices、answer、explanation、hint。分類題使用 type:'sort'、bins 與 cards。 -->
+<script>
+// 題庫集中於此：可修改題目文字、選項、答案、提示與解析。hint 僅放兩層不洩題提示。
+const GAME_QUESTIONS = {
+  "pretest": [
+    {
+      "id": "pre-1",
+      "stage": "pre",
+      "prompt": "食譜寫著要用 <span class=\"math-line\">2/3</span> 袋麵粉。哪張標籤表示相同的份量？",
+      "choices": [
+        "4/6 袋",
+        "3/5 袋",
+        "2/6 袋"
+      ],
+      "answer": 0,
+      "explanation": "分子和分母同乘 2：2/3 = 4/6，所以兩者代表相同的量。",
+      "hint": [
+        "仔細讀情境，找出食材份量與要完成的任務。",
+        "回想分子、分母要如何同時改變，或分母不同時要先做什麼。"
+      ]
+    },
+    {
+      "id": "pre-2",
+      "stage": "pre",
+      "prompt": "要把 <span class=\"math-line\">6/8</span> 盒莓果寫成最簡分數，應該怎麼做？",
+      "choices": [
+        "分子、分母同除以 2，得到 3/4",
+        "分子減 2，分母不變，得到 4/8",
+        "分子、分母各加 2，得到 8/10"
+      ],
+      "answer": 0,
+      "explanation": "6 和 8 的最大公因數是 2，同除以 2 得到 3/4；3 和 4 沒有大於 1 的公因數。",
+      "hint": [
+        "仔細讀情境，找出食材份量與要完成的任務。",
+        "回想分子、分母要如何同時改變，或分母不同時要先做什麼。"
+      ]
+    },
+    {
+      "id": "pre-3",
+      "stage": "pre",
+      "prompt": "一份鬆餅用了 <span class=\"math-line\">1/2</span> 杯牛奶，另一份用了 <span class=\"math-line\">1/4</span> 杯。總共用了多少杯？",
+      "choices": [
+        "3/4 杯",
+        "2/6 杯",
+        "2/4 杯"
+      ],
+      "answer": 0,
+      "explanation": "先把 1/2 通分成 2/4，再算 2/4 + 1/4 = 3/4 杯。",
+      "hint": [
+        "仔細讀情境，找出食材份量與要完成的任務。",
+        "回想分子、分母要如何同時改變，或分母不同時要先做什麼。"
+      ]
+    }
+  ],
+  "level1": [
+    {
+      "id": "rec-1",
+      "stage": "recognition",
+      "prompt": "魔法食譜的蘋果派圖章褪色了。書頁畫著把一塊派分成 4 份並取 3 份；請在候選派盤中找出切法不同、份量卻完全相同的一盤，讓圖章重新發光。",
+      "choices": [
+        "切成 8 份取 6 份",
+        "切成 8 份取 3 份",
+        "切成 6 份取 4 份"
+      ],
+      "answer": 0,
+      "explanation": "把每一份再平分成兩份，3/4 變成 6/8，派的實際份量沒有改變。",
+      "hint": [
+        "觀察兩個派盤實際塗色的份量；切得比較細，總量會改變嗎？",
+        "試著將其中一個分數的分子與分母同乘或同除一個數，再比對標籤。"
+      ]
+    },
+    {
+      "id": "rec-2",
+      "stage": "recognition",
+      "prompt": "配方石板顯示莓果醬用了 10 勺、總共 15 勺。食譜鎖要求輸入最簡比例，請選出不改變實際份量、又不能再縮小的配方。",
+      "choices": [
+        "2/3",
+        "5/10",
+        "10/5"
+      ],
+      "answer": 0,
+      "explanation": "10 勺中的 15 勺份量可將分子、分母同除以 5，寫成 2/3。",
+      "hint": [
+        "觀察兩個派盤實際塗色的份量；切得比較細，總量會改變嗎？",
+        "試著將其中一個分數的分子與分母同乘或同除一個數，再比對標籤。"
+      ]
+    },
+    {
+      "id": "rec-3",
+      "stage": "recognition",
+      "prompt": "書架上的銀色符號代表胡蘿蔔派的 2/5。三張候選標籤中，只有一張和符號代表相同派量；找出它才能讀取書架暗格。",
+      "choices": [
+        "6/15",
+        "2/15",
+        "6/10"
+      ],
+      "answer": 0,
+      "explanation": "2/5 的分子和分母同乘 3，得到 6/15，代表相同份量。",
+      "hint": [
+        "觀察兩個派盤實際塗色的份量；切得比較細，總量會改變嗎？",
+        "試著將其中一個分數的分子與分母同乘或同除一個數，再比對標籤。"
+      ]
+    }
+  ],
+  "level2": [
+    {
+      "id": "sort-1",
+      "stage": "sorting",
+      "type": "sort",
+      "prompt": "食材桌的四張莓果與麵粉比例卡被風吹亂。請把每張卡放進與它實際份量相同的配方籃，配對完成才能拿到儲物櫃鑰匙。",
+      "bins": [
+        {
+          "id": "half",
+          "label": "和 1/2 相等"
+        },
+        {
+          "id": "threequarters",
+          "label": "和 3/4 相等"
+        }
+      ],
+      "cards": [
+        {
+          "id": "a",
+          "label": "2/4",
+          "target": "half"
+        },
+        {
+          "id": "b",
+          "label": "6/8",
+          "target": "threequarters"
+        },
+        {
+          "id": "c",
+          "label": "3/6",
+          "target": "half"
+        },
+        {
+          "id": "d",
+          "label": "9/12",
+          "target": "threequarters"
+        }
+      ],
+      "explanation": "分子和分母同乘（或同除）一個相同的數，分數的值不變。",
+      "hint": [
+        "先觀察卡片上的份量和籃子標示，找出它們可能共用的單位。",
+        "試著約分每張卡，或將分子、分母同乘相同數字，再放入相符籃子。"
+      ]
+    }
+  ],
+  "level3": [
+    {
+      "id": "app-1",
+      "stage": "application",
+      "prompt": "鬆餅盆裡已有 2/3 袋麵粉，配方要求再加 1/6 袋。量杯刻度不同，請算出現在共用了幾袋，才不會讓麵糊太稠。",
+      "choices": [
+        "5/6 袋",
+        "3/9 袋",
+        "1/2 袋"
+      ],
+      "answer": 0,
+      "explanation": "2/3 = 4/6，所以 4/6 + 1/6 = 5/6 袋。",
+      "hint": [
+        "想想量杯刻度是否相同；不同刻度能直接合併嗎？",
+        "異分母相加減前先找公分母，讓每一份大小一致。"
+      ]
+    },
+    {
+      "id": "app-2",
+      "stage": "application",
+      "prompt": "果醬罐原有 3/4 罐，已經倒出 1/4 罐抹在派上。烤爐需要知道罐中還剩多少，請選出剩餘份量。",
+      "choices": [
+        "1/2 罐",
+        "2/8 罐",
+        "4/8 罐"
+      ],
+      "answer": 0,
+      "explanation": "分母相同，分子相減：(3−1)/4 = 2/4 = 1/2 罐。",
+      "hint": [
+        "想想量杯刻度是否相同；不同刻度能直接合併嗎？",
+        "異分母相加減前先找公分母，讓每一份大小一致。"
+      ]
+    },
+    {
+      "id": "app-3",
+      "stage": "application",
+      "prompt": "魔法廚師把 1/2 杯牛奶和 1/3 杯莓果汁記成 2/5 杯，烤爐因此拒絕啟動。請找出這份錯誤配方的問題，並選出正確修正方法。",
+      "choices": [
+        "不對，分母表示等分單位不同；要先通分成 3/6 + 2/6 = 5/6",
+        "正確，分子和分母可以分別相加",
+        "不對，只要把分母相加，分子照抄"
+      ],
+      "answer": 0,
+      "explanation": "1/2 和 1/3 的單位大小不同，不能直接把分子、分母各自相加。通分後才是在相同大小的單位下合併。",
+      "hint": [
+        "想想量杯刻度是否相同；不同刻度能直接合併嗎？",
+        "異分母相加減前先找公分母，讓每一份大小一致。"
+      ]
+    },
+    {
+      "id": "app-4",
+      "stage": "application",
+      "type": "input",
+      "prompt": "工作檯有 2/3 杯牛奶，再倒入 1/6 杯；為了讓烤爐依正確總量預熱，請輸入混合後的最簡份量。",
+      "answer": "5/6",
+      "explanation": "2/3 通分成 4/6，4/6 + 1/6 = 5/6。",
+      "hint": [
+        "想想量杯刻度是否相同；不同刻度能直接合併嗎？",
+        "異分母相加減前先找公分母，讓每一份大小一致。"
+      ]
+    },
+    {
+      "id": "app-5",
+      "stage": "application",
+      "type": "truefalse",
+      "prompt": "廚師說：「半杯牛奶加三分之一杯果汁，就是五分之二杯。」烤爐正在檢查這個說法。判斷是否正確，並想想兩種杯刻度為何需要先對齊。",
+      "answer": false,
+      "explanation": "這個說法不正確。先通分：1/2 = 3/6、1/3 = 2/6，合起來是 5/6。",
+      "hint": [
+        "想想量杯刻度是否相同；不同刻度能直接合併嗎？",
+        "異分母相加減前先找公分母，讓每一份大小一致。"
+      ]
+    }
+  ],
+  "level4": [
+    {
+      "id": "final-1",
+      "stage": "final",
+      "prompt": "小隊已從食譜桌取得等值派量線索，並在食材桌修復了 12/16 的比例。烤爐還需要再加 1/2 袋麵粉；先化簡再通分相加，算出總量作為寶箱刻印。",
+      "choices": [
+        "1/2",
+        "3/4",
+        "2/3"
+      ],
+      "answer": 0,
+      "explanation": "12/16 = 3/4；3/4 × 2/3 = 6/12 = 1/2。",
+      "hint": [
+        "回看前三關收集的配方線索，先找出各份量之間的關係。",
+        "先化簡或通分，讓兩個食材份量使用相同單位後再運算。"
+      ]
+    },
+    {
+      "id": "final-2",
+      "stage": "final",
+      "prompt": "完整魔法食譜記載草莓醬用了 1/2 罐、藍莓醬用了 1/4 罐。請算出合計份量作為封印密碼線索。",
+      "choices": [
+        "3/4 罐",
+        "2/6 罐",
+        "1/4 罐"
+      ],
+      "answer": 0,
+      "explanation": "1/2 = 2/4，因此 2/4 + 1/4 = 3/4 罐。",
+      "hint": [
+        "回看前三關收集的配方線索，先找出各份量之間的關係。",
+        "先化簡或通分，讓兩個食材份量使用相同單位後再運算。"
+      ]
+    }
+  ],
+  "posttest": [
+    {
+      "id": "post-1",
+      "stage": "post",
+      "prompt": "哪個分數和 <span class=\"math-line\">3/5</span> 相等？",
+      "choices": [
+        "9/15",
+        "6/15",
+        "3/10"
+      ],
+      "answer": 0,
+      "explanation": "3/5 的分子、分母同乘 3，得到 9/15。",
+      "hint": [
+        "仔細讀情境，找出食材份量與要完成的任務。",
+        "回想分子、分母要如何同時改變，或分母不同時要先做什麼。"
+      ]
+    },
+    {
+      "id": "post-2",
+      "stage": "post",
+      "prompt": "把 <span class=\"math-line\">12/16</span> 化成最簡分數，答案是？",
+      "choices": [
+        "3/4",
+        "6/8",
+        "4/3"
+      ],
+      "answer": 0,
+      "explanation": "12 和 16 同除以 4，得到最簡分數 3/4。",
+      "hint": [
+        "仔細讀情境，找出食材份量與要完成的任務。",
+        "回想分子、分母要如何同時改變，或分母不同時要先做什麼。"
+      ]
+    },
+    {
+      "id": "post-3",
+      "stage": "post",
+      "prompt": "果汁有 <span class=\"math-line\">2/3</span> 公升，倒出 <span class=\"math-line\">1/6</span> 公升後，剩下多少？",
+      "choices": [
+        "1/2 公升",
+        "1/3 公升",
+        "3/9 公升"
+      ],
+      "answer": 0,
+      "explanation": "2/3 = 4/6，4/6 − 1/6 = 3/6 = 1/2 公升。",
+      "hint": [
+        "仔細讀情境，找出食材份量與要完成的任務。",
+        "回想分子、分母要如何同時改變，或分母不同時要先做什麼。"
+      ]
+    }
+  ]
+};
+const QUESTION_BANK = Object.values(GAME_QUESTIONS).flat();;
+</script>
+<div class="app">
+  <header class="topbar">
+    <div class="brand"><div class="crest" aria-hidden="true">✦</div><div><strong>魔法食譜失竊事件</strong><small>分數與等值分數 · 園遊會任務</small></div></div>
+    <div class="hud"><div id="timerPill" class="hud-pill timer hidden" aria-live="off">⏳ <span id="timer">20:00</span></div><div id="scorePill" class="hud-pill hidden">✧ <span id="score">0</span></div><button id="soundBtn" class="icon-btn" type="button" aria-label="切換音效" title="切換音效">♫</button></div>
+  </header>
+
+  <main id="startScreen" class="screen start-layout">
+    <div class="start-art" aria-label="少女冒險者立繪"><div class="walk-sprite" role="img" aria-label="少女冒險者行走動畫"></div><div class="hero-caption">園遊會籌備小隊 · 見習魔法師</div></div>
+    <section class="story-card">
+      <div class="eyebrow">Quest · 家政教室密室</div>
+      <h1>魔法食譜<br><span>失竊事件</span></h1>
+      <p>明天就是學校園遊會！放學後，籌備小隊來到家政教室，卻發現食譜遭到魔法打亂、出口也被鎖住了。</p>
+      <p>在時間結束前，運用分數知識修復配方、破解線索，取回魔法食譜並解除封印！</p>
+      <div class="story-meta"><span class="tag">✦ 4 道密室關卡</span><span class="tag">◷ 限時挑戰</span><span class="tag">★ 前測＋後測</span></div>
+      <form id="startForm" class="start-controls"><input id="playerName" class="name-input" maxlength="14" autocomplete="nickname" placeholder="小隊暱稱（選填）" aria-label="小隊暱稱"><button class="primary" type="submit">開始任務　→</button></form>
+      <p class="tiny-note">答錯可以重新嘗試；分層提示共 8 次。排行榜只儲存在這台裝置的瀏覽器。</p>
+    </section>
+  </main>
+
+  <main id="gameScreen" class="screen game-layout hidden" aria-live="polite">
+    <aside class="scene-card">
+      <div class="scene-overlay"></div><div id="sceneObjects" class="scene-objects hidden" aria-label="可探索物件"></div><div class="scene-top"><span id="roomChip" class="scene-chip">家政教室</span><span id="hintChip" class="scene-chip">提示 3/3</span></div>
+      <div id="characterWrap" class="character-wrap"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDAgMzYwIj48ZWxsaXBzZSBjeD0iMTIwIiBjeT0iMzQyIiByeD0iNzAiIHJ5PSIxMyIgZmlsbD0iIzExMSIgb3BhY2l0eT0iLjI1Ii8+PHBhdGggZD0iTTU3IDMyOGwxMi0xMzBxNS0zNyA1MS00MCA0NiAzIDUxIDQwbDEyIDEzMGgtNDlsLTEzLTkxLTE0IDkxeiIgZmlsbD0iIzVmOGQ0ZSIgc3Ryb2tlPSIjMzYyNjFiIiBzdHJva2Utd2lkdGg9IjgiLz48Y2lyY2xlIGN4PSIxMjAiIGN5PSI5NiIgcj0iNDkiIGZpbGw9IiNlZGJkOTEiLz48cGF0aCBkPSJNNjkgOTVxNi03MiA1Mi03MCA1MCAyIDUyIDY5bC0yMi0yNy01NyA0eiIgZmlsbD0iIzUzMzYyNCIvPjxwYXRoIGQ9Ik03NyA1N3E0My01NCA4OC01bC00LTMwSDc5eiIgZmlsbD0iI2Y0YTI1OSIvPjxjaXJjbGUgY3g9IjEwMyIgY3k9Ijk4IiByPSI0Ii8+PGNpcmNsZSBjeD0iMTM3IiBjeT0iOTgiIHI9IjQiLz48cGF0aCBkPSJNMTA3IDExOXExMyAxMiAyNiAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM4YjQ5MzciIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTY5IDIxOGwtMzUgNThtMTM3LTU4IDM1IDU4IiBzdHJva2U9IiNlZGJkOTEiIHN0cm9rZS13aWR0aD0iMjAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==" alt="拿著食譜袋的魔法學院少女" draggable="false"></div>
+      <div class="scene-dialogue"><strong>艾莉：</strong><span id="dialogue">我們一起找線索，材料一定拿得到！</span></div>
+    </aside>
+    <section class="game-panel">
+      <div class="panel-head"><div><div id="stepLabel" class="step-label">前測</div><h2 id="panelTitle">分數線索</h2></div><span id="progressCount" class="progress-count">1 / 3</span></div>
+      <div class="progress-track" aria-label="遊戲進度"><div id="progressFill" class="progress-fill"></div></div>
+      <div id="questionArea"></div>
+      <div id="hintArea"></div>
+      <div class="panel-actions"><button id="helperOpenBtn" class="soft-button" type="button">🪄 問問數學小幫手</button><button id="hintBtn" class="hint-button" type="button">✦ 使用提示（剩 3 次）</button><span id="liveMessage" class="sort-live" aria-live="polite"></span><button id="continueBtn" class="primary hidden" type="button">繼續　→</button></div>
+    </section>
+  </main>
+
+  <main id="resultScreen" class="screen result-wrap hidden">
+    <section class="result-card">
+      <div class="eyebrow">Quest complete · 任務紀錄</div><h1 id="resultTitle" class="result-title">材料到手！</h1><p id="resultMessage">水果鬆餅攤準備完成。</p>
+      <div class="result-summary"><div class="result-stat"><small>前測（首次作答）</small><strong id="preScore">0 / 3</strong></div><div class="result-stat"><small>後測（首次作答）</small><strong id="postScore">0 / 3</strong></div><div class="result-stat"><small>任務總分</small><strong id="finalScore">0</strong></div></div>
+      <div class="compare"><span>後測星等</span><span id="starRating" class="stars" aria-label="星等">☆☆☆</span><span id="scoreChange"></span></div>
+      <div class="review-grid"><section class="review-box"><h3>錯題本與解析</h3><ul id="mistakeList" class="mistake-list"></ul><p id="noMistakes" class="empty-note hidden">太棒了！這次沒有答錯紀錄。</p></section><section class="review-box"><h3>本機排行榜</h3><p class="empty-note">僅保存在這台裝置的瀏覽器，不會上傳姓名或分數。</p><ol id="rankList" class="rank-list"></ol></section></div>
+      <div class="result-actions"><button id="playAgainBtn" class="primary" type="button">再玩一次</button><button id="reviewBtn" class="secondary" type="button">查看完整錯題本</button></div>
+    </section>
+  </main>
+  <p class="footer-note">學習小提醒：分數的分子、分母要一起乘或除；異分母加減要先通分，讓每一份大小相同。</p>
+</div>
+<button id="startNowFloat" class="start-now-float" type="button">開始任務　→</button><div id="toast" class="toast" role="status" aria-live="polite"></div><section id="helperPanel" class="helper-panel hidden" role="dialog" aria-labelledby="helperTitle"><div class="helper-head"><h3 id="helperTitle">🪄 艾莉的數學小幫手</h3><button id="helperCloseBtn" class="secondary" type="button">關閉</button></div><p class="tiny-note">遊戲內智慧提示：依目前題目引導思考，不連接外部服務。</p><div id="helperLog" class="helper-log" aria-live="polite"><div class="helper-msg ai">嗨，我是艾莉。你可以輸入自己的問題，我會陪你拆步驟，也可以點下面的問題開始。</div></div><div class="helper-prompts"><button type="button" data-ask="什麼是等值分數？">等值分數</button><button type="button" data-ask="異分母要怎麼通分？">怎麼通分</button><button type="button" data-ask="為什麼分數加法不能把分子分母直接相加？">為什麼不能直接加</button></div><form id="helperForm" class="helper-form"><input id="helperInput" maxlength="120" placeholder="輸入你的問題…" aria-label="詢問數學小幫手"><button class="primary" type="submit">送出</button></form></section>
+
+<script>
+(() => {
+  'use strict';
+  const FLOW = [
+    {key:'pre',label:'前測 · 任務簡報',title:'出發前的分數線索',room:'任務簡報',intro:'先完成 3 題小測驗，看看小隊目前掌握多少分數線索。答題後會有解析，正式闖關時再把策略用出來！',dialogue:'先暖身一下，看看我們的分數魔法有多熟！'},
+    {key:'recognition',area:'食譜桌',object:'📜 食譜桌',label:'第一關 · 解開食譜鎖',title:'辨認等值分數',room:'食譜書櫃',intro:'白板上留下了幾張食譜標籤。找出相等的分數，並把材料數量化成最簡分數，就能解開第一把鎖。',dialogue:'記得分子和分母要一起乘，或一起除喔！'},
+    {key:'sorting',area:'食材桌',object:'🍓 食材桌',label:'第二關 · 修復比例',title:'分類食材標籤',room:'上鎖的材料櫃',intro:'四張標籤被混在一起了。把它們放進相等份量的籃子，找出材料櫃的分類密碼。',dialogue:'可以拖曳卡片，也可以先點卡片再點籃子。'},
+    {key:'application',area:'魔法烤爐',object:'🔥 魔法烤爐',label:'第三關 · 破解配方',title:'修復錯誤配方',room:'烘焙工作檯',intro:'檢查錯誤算法，完成異分母分數加減，修復鬆餅配方。',dialogue:'不同分母代表不同大小的份量，要先通分。'},
+    {key:'final',area:'神秘寶箱',object:'🗝️ 神秘寶箱',label:'第四關 · 找回食譜',title:'找回魔法食譜',room:'封印寶箱',intro:'整合等值分數、約分與通分線索，打開最終寶箱！',dialogue:'最後一步了，小隊一起確認計算與線索！'},
+    {key:'post',label:'後測 · 任務紀錄',title:'出攤前的最後檢查',room:'園遊會備料區',intro:'再完成 3 題，確認小隊帶走了哪些解題方法。這份結果只會保存在目前的瀏覽器。',dialogue:'最後再檢查一次，明天的攤位就準備好了！'}
+  ];
+  const $ = (s) => document.querySelector(s);
+  const escapeHTML = (s) => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const state = {eventCount:0,flow:0,index:0,score:0,hints:8,maxHints:8,hintLevel:0,exploring:false,player:{x:12,y:68},clues:[],completedStages:[],wrong:[],first:{pre:0,post:0},totals:{pre:3,post:3},currentToken:'',currentWrong:false,currentHint:false,questionStarted:0,sortRemaining:new Set(),sortWrong:new Set(),sortSelected:null,sortFinished:false,name:'勇敢小隊',timeLeft:1200,timerId:null,sound:true,endedByTimer:false,introPending:true};
+  const stageQuestions = key => QUESTION_BANK.filter(q => q.stage === key);
+  const activeFlow = () => FLOW[state.flow];
+  const activeItems = () => stageQuestions(activeFlow().key);
+  const activeQuestion = () => activeItems()[state.index];
+  const stageCorrect = (key) => key==='pre' ? state.first.pre : key==='post' ? state.first.post : 0;
+  const allRegularCount = () => QUESTION_BANK.filter(q => q.type!=='sort').length + (QUESTION_BANK.find(q=>q.type==='sort')?.cards.length || 0);
+  let toastTimer = null;
+  let audioContext = null;
+  let eventBusy=false;
+  function shuffleChoices(q){const good=q.choices[q.answer],rest=q.choices.filter((_,i)=>i!==q.answer);for(let i=rest.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[rest[i],rest[j]]=[rest[j],rest[i]];}const at=1+Math.floor(Math.random()*(q.choices.length-1));q._displayChoices=[];let n=0;for(let i=0;i<q.choices.length;i++)q._displayChoices.push(i===at?good:rest[n++]);q._displayAnswer=at;}
+  function addHelper(text,who){const d=document.createElement('div');d.className='helper-msg '+who;d.textContent=text;$('#helperLog').appendChild(d);$('#helperLog').scrollTop=$('#helperLog').scrollHeight;}
+  function gcd(a,b){a=Math.abs(a);b=Math.abs(b);while(b)[a,b]=[b,a%b];return a||1;}
+  function fractionText(n,d){const g=gcd(n,d);n/=g;d/=g;return d===1?String(n):n+'/'+d;}
+  function helperReply(text){const q=activeQuestion(),t=text.trim(),fractions=[...t.matchAll(/(\d+)\s*\/\s*(\d+)/g)].map(m=>({n:Number(m[1]),d:Number(m[2])})).filter(f=>f.d>0);const hasEq=/等值|相等|一樣多|一樣大|比較/.test(t),isAdd=/加|\+|＋/.test(t),isSub=/減|\-|−|−/.test(t);if(fractions.length>=2&&(isAdd||isSub)){const [x,y]=fractions,den=x.d/gcd(x.d,y.d)*y.d,n1=x.n*(den/x.d),n2=y.n*(den/y.d),sum=isAdd?n1+n2:n1-n2;return '我們一起算：先把分母變成共同的 '+den+'。\n'+x.n+'/'+x.d+' = '+n1+'/'+den+'，'+y.n+'/'+y.d+' = '+n2+'/'+den+'。\n所以 '+(isAdd?'相加':'相減')+'分子：'+n1+(isAdd?' + ':' − ')+n2+' = '+sum+'，答案是 '+fractionText(sum,den)+'。你也可以檢查：現在每一份是不是同樣大小？';}if(fractions.length>=2&&hasEq){const [x,y]=fractions,xy=x.n*y.d,yx=y.n*x.d;return xy===yx?'相等喔！可以交叉檢查：'+x.n+' × '+y.d+' = '+xy+'，'+y.n+' × '+x.d+' = '+yx+'。兩個乘積一樣，分數相等。':'目前看起來不相等：交叉相乘會得到 '+xy+' 和 '+yx+'，兩個結果不同。';}if(fractions.length>=2&&/大|小|多|少/.test(t)){const [x,y]=fractions,c=x.n*y.d-y.n*x.d,den=x.d/gcd(x.d,y.d)*y.d;return c===0?'兩個分數一樣大。':('先通分到 '+den+'：'+x.n+'/'+x.d+' = '+(x.n*(den/x.d))+'/'+den+'，'+y.n+'/'+y.d+' = '+(y.n*(den/y.d))+'/'+den+'。所以 '+(c>0?x.n+'/'+x.d+' 比較大。':y.n+'/'+y.d+' 比較大。'));}if(fractions.length===1&&/最簡|約分|化簡/.test(t)){const f=fractions[0],g=gcd(f.n,f.d);return '我們找分子 '+f.n+' 和分母 '+f.d+' 的最大公因數：'+g+'。分子、分母一起除以 '+g+'，得到 '+fractionText(f.n,f.d)+'。這就是最簡分數。';}if(/等值|相等/.test(t))return '等值分數是看起來不同、但代表同一個量的分數。例如 1/2 和 2/4 一樣大，因為分子和分母同乘 2，分數的值不變。你可以輸入兩個分數，我陪你檢查。';if(/加法|減法|加減|怎麼加|怎麼減/.test(t))return '分數加減先看分母：分母相同就直接加減分子；分母不同就先通分成等值分數，再計算分子，最後檢查能不能約分。你可以輸入一道算式，例如 1/2 + 1/3，我會陪你逐步算。';if(/通分/.test(t))return '通分是把分數改寫成分母相同的等值分數。先找分母的共同倍數，再讓每個分數的分子、分母同乘相同的數。試試看：1/2 和 1/3 可以都改成分母 6。';if(/分母|直接相加|為什麼|不能/.test(t))return '分母表示「每一份有多大」。像 1/2 是把整體分成 2 份，1/3 是分成 3 份，每份大小不同，所以不能直接把分子和分母分別相加。先通分成同樣大小的份數，再相加分子。';if(/最簡|約分/.test(t))return '約分時，分子和分母要同時除以相同的公因數；一直約到沒有大於 1 的公因數，就是最簡分數。你可以輸入一個分數，我帶你約一次。';if(/這題|提示|卡住|怎麼解|幫我/.test(t)&&q)return '先不急著看答案，我們拆一步：'+q.hint+' 你先試著說出第一步要做什麼，我再陪你檢查。';if(fractions.length===1){const f=fractions[0];return f.n+'/'+f.d+' 表示把一個整體平均分成 '+f.d+' 份，取其中 '+f.n+' 份。你想問它的等值分數、約分，還是大小比較？';}return '我目前專心陪你學「分數與等值分數」。你可以問：等值分數是什麼、怎麼通分、為什麼不能直接加；也可以輸入算式，例如 1/2 + 1/3。';}
+  function maybeEvent(){if(eventBusy||state.eventCount>=3||state.flow===0||state.flow>=FLOW.length)return;const elapsed=1200-state.timeLeft;if(elapsed<120||elapsed<state.eventCount*150+120)return;state.eventCount++;eventBusy=true;const es=[{t:'⚡ 魔法烤箱突然熄火！',p:'烤盤切成 8 等份，烤好 6 份。最簡分數是？',c:['3/4','6/4','2/8'],a:0},{t:'📦 園遊會訂單臨時加量！',p:'原本準備 1/2 盤，再加 1/4 盤，共幾盤？',c:['3/4','2/6','1/6'],a:0},{t:'⏰ 警衛伯伯來電提醒！',p:'有 3/4 罐果醬，用掉 1/2 罐，還剩多少？',c:['1/4','2/6','2/4'],a:0}];const e=es[(state.eventCount-1)%es.length],eventQ={choices:e.c,answer:e.a};shuffleChoices(eventQ);e.shown=eventQ._displayChoices;e.key=eventQ._displayAnswer;const o=document.createElement('div');o.className='event-shade';o.innerHTML='<section class="event-card" role="dialog" aria-modal="true"><div class="eyebrow">突發狀況 · 快速應變</div><h2>'+e.t+'</h2><p>'+e.p+'</p><div class="event-choices">'+e.shown.map((v,i)=>'<button data-i="'+i+'" type="button">'+v+'</button>').join('')+'</div><p id="eventResult" aria-live="polite"></p></section>';document.body.appendChild(o);o.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{let ok=+b.dataset.i===e.key;state.score=Math.max(0,state.score+(ok?30:-10));updateHud();$('#eventResult',o).textContent=ok?'應變成功！+30 分':'先記住：這類題目需要通分。−10 分';o.querySelectorAll('button').forEach(x=>x.disabled=true);setTimeout(()=>{o.remove();eventBusy=false;},1200);});}
+
+  function playTone(ok){ if(!state.sound) return; try{audioContext ||= new (window.AudioContext||window.webkitAudioContext)();const osc=audioContext.createOscillator(),gain=audioContext.createGain();osc.type='sine';osc.frequency.value=ok?740:210;gain.gain.setValueAtTime(.0001,audioContext.currentTime);gain.gain.exponentialRampToValueAtTime(.12,audioContext.currentTime+.02);gain.gain.exponentialRampToValueAtTime(.0001,audioContext.currentTime+.22);osc.connect(gain);gain.connect(audioContext.destination);osc.start();osc.stop(audioContext.currentTime+.23);}catch(_){}}
+  function showToast(text){const t=$('#toast');t.textContent=text;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2400)}
+  function setScreen(which){$('#startNowFloat').classList.toggle('hidden',which!=='start');$('#startScreen').classList.toggle('hidden',which!=='start');$('#gameScreen').classList.toggle('hidden',which!=='game');$('#resultScreen').classList.toggle('hidden',which!=='result');$('#timerPill').classList.toggle('hidden',which==='start');$('#scorePill').classList.toggle('hidden',which==='start');window.scrollTo({top:0,behavior:'smooth'});}
+  function updateHud(){const mm=Math.floor(state.timeLeft/60).toString().padStart(2,'0'),ss=(state.timeLeft%60).toString().padStart(2,'0');$('#timer').textContent=`${mm}:${ss}`;$('#score').textContent=state.score;$('#timerPill').classList.toggle('urgent',state.timeLeft<=300);$('#hintChip').textContent=`提示 ${state.hints}/${state.maxHints}`;$('#hintBtn').textContent=`✦ 使用提示（剩 ${state.hints} 次）`;$('#hintBtn').disabled=state.hints<=0;}
+  function startTimer(){clearInterval(state.timerId);state.timerId=setInterval(()=>{if(state.timeLeft>0){state.timeLeft--;updateHud();if(state.timeLeft===0){state.endedByTimer=true;showToast('時間到！仍可完成最後的學習回顧。');}maybeEvent();}},1000)}
+  function token(){return `${state.flow}:${state.index}`}
+  function prepareQuestion(){const q=activeQuestion(),t=token();if(!q)return;if(state.currentToken!==t){state.currentToken=t;state.currentWrong=false;state.currentHint=false;state.hintLevel=0;state.questionStarted=Date.now();state.sortRemaining=new Set(q.type==='sort'?q.cards.map(c=>c.id):[]);state.sortWrong=new Set();state.sortSelected=null;state.sortFinished=false;$('#hintArea').innerHTML='';$('#liveMessage').textContent='';$('#continueBtn').classList.add('hidden');}}
+  function updateProgress(){const globalIndex=FLOW.slice(0,state.flow).reduce((n,f)=>n+stageQuestions(f.key).length,0)+state.index;const total=FLOW.reduce((n,f)=>n+stageQuestions(f.key).length,0);$('#progressFill').style.width=`${Math.min(100,globalIndex/total*100)}%`;$('#progressCount').textContent=`${Math.min(state.index+1,activeItems().length)} / ${activeItems().length}`;}
+  function renderTransition(){const f=activeFlow();$('#stepLabel').textContent=f.label;$('#panelTitle').textContent=f.title;$('#progressCount').textContent=(state.index+1)+' / '+activeItems().length;$('#hintArea').innerHTML='';$('#hintBtn').classList.add('hidden');$('#continueBtn').classList.add('hidden');$('#roomChip').textContent=f.room;$('#dialogue').textContent=f.dialogue;if(f.area){state.exploring=true;state.player={x:8,y:73};const names=['食譜桌','食材桌','魔法烤爐','神秘寶箱'],icons=['📜','🍓','🔥','🗝️'],current=state.flow-1,compact=window.innerWidth<=680,positions=compact?[26,74,26,74]:[18,40,63,84],rows=compact?[18,18,82,82]:[35,56,35,56];$('#sceneObjects').classList.remove('hidden');$('#sceneObjects').innerHTML=names.map((n,i)=>'<button type="button" class="scene-object '+(i===current?'ready':'')+'" data-object="'+i+'" style="left:'+positions[i]+'%;top:'+rows[i]+'%" '+(i>current?'disabled':'')+' aria-label="'+(i>current?'尚未解鎖：':'前往')+n+'">'+icons[i]+' '+n+' '+(i<current?'✓':i>current?'🔒':'')+'</button>').join('');$('.scene-card').classList.add('exploring');updatePlayer();$('#questionArea').innerHTML='<div class="transition-view"><div class="transition-icon">'+icons[current]+'</div><h2>'+escapeHTML(f.title)+'</h2><p>'+escapeHTML(f.intro)+'</p><div class="mission-strip">'+names.map((n,i)=>'<span class="mission-chip '+(state.completedStages.includes(i)?'done':'')+'">'+(state.completedStages.includes(i)?'✓':'◦')+' '+n+'</span>').join('')+'</div><p class="explore-note">目標：移動角色前往發光的<strong>'+escapeHTML(f.area)+'</strong>，點擊物件，或靠近後按 <kbd>E</kbd> 調查。</p><div class="explore-touch"><div class="dpad" aria-label="角色方向控制"><button data-move="up" aria-label="向上">↑</button><button data-move="left" aria-label="向左">←</button><button data-move="down" aria-label="向下">↓</button><button data-move="right" aria-label="向右">→</button></div><button id="interactNow" class="primary" type="button" disabled>靠近物件後調查　E</button></div><p class="explore-note">已收集線索：'+(state.clues.join('、')||'尚無')+'</p></div>';$('#sceneObjects').querySelectorAll('[data-object]').forEach(b=>b.addEventListener('click',()=>{const i=Number(b.dataset.object);if(i===current){state.player={x:Math.max(8,positions[i]-8),y:Math.max(22,Math.min(68,rows[i]+(rows[i]<50?12:-12)))};updatePlayer();interactWithObject();}}));$('#questionArea').querySelectorAll('[data-move]').forEach(b=>b.addEventListener('click',()=>movePlayer(b.dataset.move)));$('#interactNow').addEventListener('click',interactWithObject);}else{state.exploring=false;$('.scene-card').classList.remove('exploring');$('#sceneObjects').classList.add('hidden');$('#sceneObjects').innerHTML='';$('#questionArea').innerHTML='<div class="transition-view"><div class="transition-icon">'+(state.flow===0?'📜':'✨')+'</div><h2>'+escapeHTML(f.title)+'</h2><p>'+escapeHTML(f.intro)+'</p><button id="enterStageBtn" class="primary" type="button">'+(state.flow===0?'開始前測':'開始後測')+'　→</button></div>';$('#enterStageBtn').addEventListener('click',()=>{state.introPending=false;state.currentToken='';renderCurrent();});}updateProgress();}
+function updatePlayer(){const card=$('.scene-card');card.style.setProperty('--player-x',state.player.x+'%');card.style.setProperty('--player-y',state.player.y+'%');const zone=FLOW[state.flow].area?state.flow-1:-1;const compact=window.innerWidth<=680,target=(compact?[26,74,26,74]:[18,40,63,84])[zone],targetY=(compact?[29,29,55,55]:[35,56,35,56])[zone];const near=zone>=0&&Math.abs(state.player.x-target)<15&&Math.abs(state.player.y-targetY)<35;const b=$('#interactNow');if(b)b.disabled=!near;$('#liveMessage').textContent=near?'已靠近物件，按 E 或點擊調查。':'方向鍵／WASD 移動；也可直接點擊發光物件。';}
+function movePlayer(dir){if(!state.exploring)return;const delta={up:[0,-7],down:[0,7],left:[-7,0],right:[7,0]}[dir];if(!delta)return;state.player.x=Math.max(6,Math.min(94,state.player.x+delta[0]));state.player.y=Math.max(22,Math.min(74,state.player.y+delta[1]));updatePlayer();}
+function interactWithObject(){if(!state.exploring)return;const z=FLOW[state.flow].area?state.flow-1:-1,compact=window.innerWidth<=680,target=(compact?[26,74,26,74]:[18,40,63,84])[z],targetY=(compact?[29,29,55,55]:[35,56,35,56])[z];if(z<0||Math.abs(state.player.x-target)>=15||Math.abs(state.player.y-targetY)>=35){showToast('再靠近發光的物件一點！');return;}state.exploring=false;state.introPending=false;$('.scene-card').classList.remove('exploring');$('#dialogue').textContent=FLOW[state.flow].dialogue+' 線索到手後，我們就能前往下一區。';renderCurrent();}
+document.addEventListener('keydown',e=>{if(!state.exploring||e.target.closest('input,textarea,select,[contenteditable="true"]'))return;const map={ArrowUp:'up',w:'up',W:'up',ArrowDown:'down',s:'down',S:'down',ArrowLeft:'left',a:'left',A:'left',ArrowRight:'right',d:'right',D:'right'};if(map[e.key]){e.preventDefault();movePlayer(map[e.key]);}else if(e.key==='e'||e.key==='E'){e.preventDefault();interactWithObject();}});  function renderCurrent(){if(state.flow>=FLOW.length){finishGame();return;}if(state.introPending){renderTransition();return;}prepareQuestion();const f=activeFlow(),q=activeQuestion();if(!q){nextFlow();return;}$('#hintBtn').classList.remove('hidden');$('#stepLabel').textContent=f.label;$('#panelTitle').textContent=f.title;$('#roomChip').textContent=f.room;$('#dialogue').textContent=f.dialogue;updateProgress();if(q.type==='sort')renderSort(q);else if(q.type==='input')renderInput(q);else if(q.type==='truefalse')renderTrueFalse(q);else renderChoice(q);updateHud();}
+  function renderChoice(q){shuffleChoices(q);const root=$('#questionArea');root.innerHTML=`<p class="prompt">${q.prompt}</p><p class="subprompt">選出最合理的答案。答錯後先看解析，再重新挑戰。</p><div class="choice-list" role="group" aria-label="答案選項">${q._displayChoices.map((c,i)=>`<button class="choice" type="button" data-choice="${i}"><span class="choice-letter">${String.fromCharCode(65+i)}</span>${escapeHTML(c)}</button>`).join('')}</div><div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>`;root.querySelectorAll('[data-choice]').forEach(btn=>btn.addEventListener('click',()=>submitChoice(q,Number(btn.dataset.choice))));}
+  function renderInput(q){const root=$('#questionArea');root.innerHTML=`<p class="prompt">${q.prompt}</p><p class="subprompt">輸入分數（例如 1/3），再送出答案。</p><div class="type-input"><input id="typedAnswer" maxlength="12" inputmode="text" placeholder="輸入分數" aria-label="輸入分數答案"><button id="submitTyped" class="primary" type="button">送出</button></div><div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>`;$('#submitTyped').onclick=()=>submitTyped(q);$('#typedAnswer').onkeydown=e=>{if(e.key==='Enter')submitTyped(q)};}
+  function renderTrueFalse(q){const root=$('#questionArea');root.innerHTML=`<p class="prompt">${q.prompt}</p><p class="subprompt">判斷這個說法是否正確。</p><div class="choice-list"><button class="choice" data-tf="true" type="button">✓ 正確</button><button class="choice" data-tf="false" type="button">✕ 不正確</button></div><div id="feedback" class="feedback hidden" role="status" aria-live="polite"></div>`;root.querySelectorAll('[data-tf]').forEach(b=>b.onclick=()=>{if((b.dataset.tf==='true')===q.answer){root.querySelectorAll('[data-tf]').forEach(x=>x.disabled=true);correctResponse(q)}else wrongResponse(q,b.textContent.trim())});}
+  function correctResponse(q){const pts=addPoints(100,!state.currentWrong&&!state.currentHint);playTone(true);$('.character-wrap').classList.add('celebrate');setTimeout(()=>$('.character-wrap').classList.remove('celebrate'),900);$('#dialogue').textContent='太好了！我們一起修復了一份配方，線索已經出現。';const box=$('#feedback');box.className='feedback good';box.innerHTML=`<strong>答對了！</strong><span>${escapeHTML(q.explanation)}（獲得 ${pts} 分）</span>`;$('#continueBtn').textContent=state.index===activeItems().length-1?(state.flow===FLOW.length-1?'查看任務紀錄　→':'完成本階段　→'):'下一題　→';$('#continueBtn').classList.remove('hidden');}
+  function wrongResponse(q,value){recordWrong(q,value);const box=$('#feedback');box.className='feedback bad';box.innerHTML='<strong>沒關係，再檢查一次！</strong><span>想想食材份量的單位是否相同，或分子與分母有沒有一起改變。試著調整後重新作答。</span>';$('#dialogue').textContent='這次先看線索，我們一起找出哪個步驟還能再檢查。';}
+  function submitTyped(q){const i=$('#typedAnswer'),v=i.value.trim().replaceAll(' ','');if(!v){showToast('先輸入一個分數喔！');i.focus();return;}if((q.accepted||[q.answer]).includes(v)){i.disabled=true;$('#submitTyped').disabled=true;correctResponse(q)}else wrongResponse(q,v);}
+  function showFeedback(kind,title,message,canContinue){if(kind==='bad'){$('#dialogue').textContent='別擔心，再看看材料線索，換個方法試試。';$('.character-wrap').classList.add('worry');setTimeout(()=>$('.character-wrap').classList.remove('worry'),800);}const box=$('#feedback');if(!box)return;box.className='feedback '+kind;box.innerHTML='<strong>'+escapeHTML(title)+'</strong><span>'+escapeHTML(message)+'</span><div class="feedback-actions">'+(canContinue?'<button class="soft-button" id="retryAction" type="button">再試一次</button>':'')+'</div>';if(canContinue)$('#retryAction').addEventListener('click',()=>{box.classList.add('hidden');const first=$('#questionArea .choice:not(:disabled)');if(first)first.focus();});}
+  function addPoints(base,first){const pts=base+(first&&!state.currentHint?30:(state.currentHint?20:0));state.score+=pts;updateHud();return pts;}
+  function recordWrong(q,answer){state.wrong.push({stage:activeFlow().label,prompt:q.prompt.replace(/<[^>]*>/g,''),answer:String(answer),correct:q.type==='sort'?q.explanation:q.type==='input'?q.answer:q.type==='truefalse'?(q.answer?'正確':'不正確'):q.choices[q.answer],explanation:q.explanation});state.currentWrong=true;playTone(false);}
+  function submitChoice(q,index){$('#questionArea').querySelectorAll('.choice').forEach(b=>b.classList.remove('wrong'));if(index===q._displayAnswer){const first=!state.currentWrong&&!state.currentHint;const pts=addPoints(100,first);if(activeFlow().key==='pre'&&first)state.first.pre++;if(activeFlow().key==='post'&&first)state.first.post++;playTone(true);$('#questionArea').querySelectorAll('.choice').forEach((b,i)=>{b.disabled=true;if(i===index)b.classList.add('correct')});showFeedback('good','答對了！',`${q.explanation}（獲得 ${pts} 分）`,false);$('#continueBtn').textContent=state.index===activeItems().length-1?(state.flow===FLOW.length-1?'查看任務紀錄　→':'完成本階段　→'):'下一題　→';$('#continueBtn').classList.remove('hidden');$('#continueBtn').focus();}else{recordWrong(q,q._displayChoices[index]);$('#questionArea').querySelectorAll('.choice').forEach((b,i)=>{b.classList.toggle('wrong',i===index)});showFeedback('bad','再想一想','請重新觀察食材份量與單位，再選一次。',true);}}
+  function renderSort(q){const root=$('#questionArea');root.innerHTML=`<p class="prompt">${q.prompt}</p><p class="sort-instruction">拖曳卡片到籃子；觸控或鍵盤也可先選卡片，再點選籃子。</p><div class="sort-board">${q.bins.map(b=>`<div class="dropzone" data-bin="${b.id}" role="group" aria-label="${escapeHTML(b.label)}"><h3>${escapeHTML(b.label)}</h3><div class="bucket-items" id="bucket-${b.id}"></div></div>`).join('')}</div><div class="sort-tray" id="sortTray"></div><div id="sortFeedback" class="feedback hidden" role="status" aria-live="polite"></div><p id="sortLive" class="sort-live" aria-live="polite">已分類 0 / ${q.cards.length}</p>`;const tray=$('#sortTray');q.cards.forEach(card=>{if(!state.sortRemaining.has(card.id))return;const b=document.createElement('button');b.type='button';b.className='sort-card';b.textContent=card.label;b.dataset.card=card.id;b.setAttribute('aria-label',`分數卡 ${card.label}，選取後再點分類籃`);b.addEventListener('click',()=>{state.sortSelected=card.id;root.querySelectorAll('.sort-card').forEach(x=>x.classList.toggle('selected',x.dataset.card===card.id));$('#liveMessage').textContent=`已選取 ${card.label}，請選擇分類籃。`});b.addEventListener('pointerdown',()=>{state.sortSelected=card.id;root.querySelectorAll('.sort-card').forEach(x=>x.classList.toggle('selected',x.dataset.card===card.id));});b.addEventListener('pointerup',e=>{const target=document.elementFromPoint(e.clientX,e.clientY)?.closest('[data-bin]');if(target)placeCard(card.id,target.dataset.bin,q)});tray.appendChild(b);});root.querySelectorAll('[data-bin]').forEach(zone=>{zone.addEventListener('click',()=>{if(state.sortSelected)placeCard(state.sortSelected,zone.dataset.bin,q)});zone.addEventListener('pointerenter',()=>zone.classList.add('drag-over'));zone.addEventListener('pointerleave',()=>zone.classList.remove('drag-over'));zone.addEventListener('pointerup',()=>{zone.classList.remove('drag-over');if(state.sortSelected)placeCard(state.sortSelected,zone.dataset.bin,q);});});q.bins.forEach(bin=>q.cards.filter(c=>!state.sortRemaining.has(c.id)&&c.target===bin.id).forEach(c=>appendChip(c,bin.id)));if(state.sortRemaining.size===0)completeSort(q);}
+  function appendChip(card,binId){const holder=$(`#bucket-${binId}`);if(holder&&!holder.querySelector(`[data-chip="${card.id}"]`)){const chip=document.createElement('span');chip.className='bucket-chip';chip.dataset.chip=card.id;chip.textContent=card.label;holder.appendChild(chip);}}
+  function rootClearSelected(){document.querySelectorAll('.sort-card.selected').forEach(c=>c.classList.remove('selected'));}
+  function placeCard(cardId,binId,q){if(!state.sortRemaining.has(cardId)||state.sortFinished)return;const card=q.cards.find(c=>c.id===cardId);const bin=q.bins.find(b=>b.id===binId);const box=$('#sortFeedback');state.sortSelected=null;rootClearSelected();if(card.target===binId){const first=!state.sortWrong.has(cardId)&&!state.currentHint;const pts=addPoints(80,first);state.sortRemaining.delete(cardId);state.sortSelected=null;appendChip(card,binId);const button=$(`[data-card="${cardId}"]`);if(button)button.remove();$('#sortLive').textContent=`已分類 ${q.cards.length-state.sortRemaining.size} / ${q.cards.length}；${card.label} 放對了，+${pts} 分。`;box.className='feedback good';box.innerHTML=`<strong>分類正確</strong><span>${escapeHTML(card.label)} 約分後是 ${escapeHTML(bin.label.replace('和 ','').replace(' 相等',''))}。</span>`;playTone(true);if(state.sortRemaining.size===0)completeSort(q);}else{state.sortWrong.add(cardId);state.currentWrong=true;recordWrong(q,`${card.label} → ${bin.label}`);box.className='feedback bad';box.innerHTML=`<strong>這張卡還沒放對</strong><span>想想卡片上的份量如何化簡，再放入相符的籃子。</span><div class="feedback-actions"><button id="sortRetry" class="soft-button" type="button">再試這張卡</button></div>`;$('#sortRetry').addEventListener('click',()=>{state.sortSelected=cardId;const button=$(`[data-card="${cardId}"]`);button?.classList.add('selected');button?.focus();});$('#sortLive').textContent='看過解析後，再把這張卡拖到另一個籃子。';}}
+  function completeSort(q){if(state.sortFinished)return;state.sortFinished=true;$('#sortLive').textContent=`全部分類完成！${q.explanation}`;const box=$('#sortFeedback');box.className='feedback good';box.innerHTML=`<strong>櫃子解鎖！</strong><span>${escapeHTML(q.explanation)}</span>`;$('#continueBtn').textContent='領取線索　→';$('#continueBtn').classList.remove('hidden');$('#continueBtn').focus();}
+  function sendHelper(e){e.preventDefault();const i=$('#helperInput'),t=i.value.trim();if(!t)return;askHelper(t);i.value='';}
+  function askHelper(t){addHelper(t,'user');addHelper(helperReply(t),'ai');}
+  function requestHint(){const q=activeQuestion();if(!q)return;const list=Array.isArray(q.hint)?q.hint:[q.hint];if(state.hintLevel>=Math.min(2,list.length)){showToast('這題的兩層提示已用完，先試著自己推理看看。');return;}const tip=list[state.hintLevel++];state.hints=Math.max(0,state.hints-1);state.currentHint=true;$('#hintArea').innerHTML='<div class="hint-text"><strong>提示 '+state.hintLevel+'：</strong>'+escapeHTML(tip)+'</div>';$('#dialogue').textContent='別急，我們再一起觀察食材份量和線索。';updateHud();showToast('取得一個解題提示');}
+  function nextQuestion(){state.index++;state.currentToken='';if(state.index>=activeItems().length){nextFlow();return;}renderCurrent();}
+  function nextFlow(){if(state.flow>=1&&state.flow<=4){state.completedStages.push(state.flow-1);const reward=['等值分數圖章','簡化比例卡','修復配方鑰匙','魔法食譜碎片'][state.flow-1];state.clues.push(reward);showToast('取得線索：'+reward);}state.flow++;state.index=0;state.currentToken='';state.introPending=true;if(state.flow>=FLOW.length){finishGame();return;}renderTransition();}
+  function safeLoadBoard(){try{const d=JSON.parse(localStorage.getItem('fractionEscapeLeaderboard')||'[]');return Array.isArray(d)?d:[]}catch(_){return[]}}
+  function finishGame(){state.exploring=false;$('.scene-card').classList.remove('exploring');$('#sceneObjects').classList.add('hidden');clearInterval(state.timerId);$('#timerPill').classList.remove('urgent');const postCount=state.totals.post,percent=postCount?state.first.post/postCount:0;const stars=percent>=.85?3:percent>=.6?2:1;$('#resultTitle').textContent=state.endedByTimer?'時間到，學習紀錄完成！':'材料到手！';$('#resultMessage').textContent=state.endedByTimer?'倒數結束了，但小隊仍完成了數學任務與後測。下次可以再挑戰一次。':'小隊找回完整魔法食譜，解除封印，園遊會的水果鬆餅攤準備完成！';$('#preScore').textContent=`${state.first.pre} / ${state.totals.pre}`;$('#postScore').textContent=`${state.first.post} / ${state.totals.post}`;$('#finalScore').textContent=state.score;$('#starRating').textContent='★'.repeat(stars)+'☆'.repeat(3-stars);$('#scoreChange').textContent=`前測 ${state.first.pre} 題 → 後測 ${state.first.post} 題（首次作答）`;const list=$('#mistakeList');list.innerHTML='';state.wrong.forEach((m,i)=>{const li=document.createElement('li');li.innerHTML=`<b>${escapeHTML(m.stage)} · 錯題 ${i+1}</b><br>${escapeHTML(m.prompt)}<br>你的答案：${escapeHTML(m.answer)}<br>解析：${escapeHTML(m.explanation)}`;list.appendChild(li)});$('#noMistakes').classList.toggle('hidden',state.wrong.length!==0);const entry={name:state.name,score:state.score,stars,at:new Date().toISOString()};const board=[...safeLoadBoard(),entry].sort((a,b)=>b.score-a.score).slice(0,5);try{localStorage.setItem('fractionEscapeLeaderboard',JSON.stringify(board))}catch(_){}renderBoard(board);setScreen('result');}
+  function renderBoard(board){const root=$('#rankList');root.innerHTML='';if(!board.length){root.innerHTML='<li class="empty-note">目前還沒有紀錄。</li>';return;}board.forEach((r,i)=>{const li=document.createElement('li');li.innerHTML=`<span>${i+1}. ${escapeHTML(r.name||'勇敢小隊')} ${'★'.repeat(Math.max(1,Math.min(3,r.stars||1)))}</span><strong>${Number(r.score)||0} 分</strong>`;root.appendChild(li);});}
+  function restart(){clearInterval(state.timerId);state.flow=0;state.index=0;state.score=0;state.hints=8;state.wrong=[];state.clues=[];state.completedStages=[];state.first={pre:0,post:0};state.currentToken='';state.currentWrong=false;state.currentHint=false;state.timeLeft=1080;state.eventCount=0;eventBusy=false;state.endedByTimer=false;state.introPending=true;$('#hintArea').innerHTML='';setScreen('start');updateHud();}
+  function begin(e){e.preventDefault();state.completedStages=[];state.clues=[];state.exploring=false;state.hints=8;state.name=$('#playerName').value.trim().slice(0,14)||'勇敢小隊';state.flow=0;state.index=0;state.score=0;state.hints=8;state.wrong=[];state.clues=[];state.completedStages=[];state.first={pre:0,post:0};state.currentToken='';state.introPending=false;state.timeLeft=1080;state.endedByTimer=false;setScreen('game');updateHud();startTimer();renderCurrent();}
+  $('#startNowFloat').addEventListener('click',()=>$('#startForm').requestSubmit());document.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>askHelper(b.dataset.ask)));$('#helperOpenBtn').addEventListener('click',()=>{$('#helperPanel').classList.toggle('hidden');if(!$('#helperPanel').classList.contains('hidden'))$('#helperInput').focus()});$('#helperCloseBtn').addEventListener('click',()=>$('#helperPanel').classList.add('hidden'));$('#helperForm').addEventListener('submit',sendHelper);$('#startForm').addEventListener('submit',begin);$('#hintBtn').addEventListener('click',requestHint);$('#continueBtn').addEventListener('click',nextQuestion);$('#soundBtn').addEventListener('click',()=>{state.sound=!state.sound;$('#soundBtn').textContent=state.sound?'♫':'♪';$('#soundBtn').setAttribute('aria-label',state.sound?'關閉音效':'開啟音效');showToast(state.sound?'音效已開啟':'音效已關閉');});$('#playAgainBtn').addEventListener('click',restart);$('#reviewBtn').addEventListener('click',()=>{$('#mistakeList').scrollIntoView({behavior:'smooth',block:'center'});$('#mistakeList').focus?.();});$('#timer').textContent='18:00';updateHud();
+})();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
